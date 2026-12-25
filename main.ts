@@ -15,9 +15,16 @@ import { fileURLToPath } from "node:url";
 const LINE: string =
   "I'm dying at 1% and you're using my last light as a flashlight to find my charger.";
 
+// Competition gate: entry.txt must be 1-159 characters. The brief says
+// "under 160", so the true ceiling is 159, never 160 -- named here so a
+// later revision cannot quietly swap in the wrong number.
+const GATE_MAX_CHARS: number = 159;
+
 function validate(line: string): void {
-  if (line.length < 1 || line.length > 159) {
-    throw new Error("line must be 1-159 characters, got " + line.length);
+  if (line.length < 1 || line.length > GATE_MAX_CHARS) {
+    throw new Error(
+      "gate: line must be 1-" + GATE_MAX_CHARS + " characters, got " + line.length
+    );
   }
   if (line.trim().length === 0) {
     throw new Error("line must not be only whitespace");
@@ -28,6 +35,12 @@ function validate(line: string): void {
   });
   if (hasControl) {
     throw new Error("line must be a single line without control characters");
+  }
+  if (line !== line.trim()) {
+    throw new Error("gate: line must not have leading or trailing whitespace");
+  }
+  if (line.includes("  ")) {
+    throw new Error("gate: line must not contain double spaces");
   }
 }
 
