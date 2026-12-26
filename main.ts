@@ -1,19 +1,22 @@
 // One Percent, One Last Line
 //
-// Why this line: it lands squarely on the 1% moment, gives the phone a
-// dramatic, slightly desperate dying voice, and turns on one instantly
-// pictured irony -- the owner is burning the phone's last light as a
-// flashlight to hunt for the very charger that could save it. The punch
-// word, "charger", sits at the very end, there are no wasted words, no
-// pun, no jargon, and no obscure reference: anyone who has ever drained
-// a battery gets it in one read. Against a field of generic charger
-// romance, the specific flashlight irony is the fresher angle.
+// Why this line: it lands squarely on the 1% moment and gives the phone
+// a dramatic, slightly desperate dying voice -- "at least" is a plea,
+// not an observation. The turn borrows the oldest funeral etiquette
+// there is, wait until the body is cold, and aims it at the owner who
+// is already shopping for a replacement phone while this one is still
+// dying in their hand. That betrayal is understood in one read, the
+// punch word "replacement" sits at the very end, and there are no
+// wasted words, no pun, and no jargon. It also steps away from the
+// crowded charger-romance and flashlight angles entirely: the joke is
+// not about the charger, it is about being replaced before you are
+// even gone.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const LINE: string =
-  "I'm dying at 1% and you're using my last light as a flashlight to find my charger.";
+  "I'm dying at 1% — at least wait until I'm cold before you shop for my replacement.";
 
 // Competition gate: entry.txt must be 1-159 characters. The brief says
 // "under 160", so the true ceiling is 159, never 160 -- named here so a

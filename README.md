@@ -7,11 +7,13 @@
 A dying smartphone's last words at 1% battery, in one line under 160
 characters:
 
-> I'm dying at 1% and you're using my last light as a flashlight to find my charger.
+> I'm dying at 1% — at least wait until I'm cold before you shop for my replacement.
 
-The joke: instead of saving the phone, its owner is spending its final
-charge on the flashlight — searching for the one thing that could have
-saved it. The punch lands on the last word: *charger*.
+The joke: the phone borrows the oldest funeral etiquette there is —
+wait until the body is cold — and aims it at an owner who is already
+shopping for a new phone while this one is still dying in their hand.
+"At least" makes it a plea, not an observation, and the punch lands on
+the last word: *replacement*.
 
 ## Run
 
